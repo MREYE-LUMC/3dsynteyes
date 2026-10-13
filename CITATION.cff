@@ -1,0 +1,69 @@
+cff-version: "1.2.0"
+authors:
+- family-names: Dam
+  given-names: Nadine P.
+  name-particle: van
+  orcid: "https://orcid.org/0009-0006-8283-9441"
+- family-names: Beenakker
+  given-names: Jan-Willem M.
+  orcid: "https://orcid.org/0000-0003-0479-5587"
+contact:
+- family-names: Dam
+  given-names: Nadine P.
+  name-particle: van
+  email: n.p.van_dam@lumc.nl
+  orcid: "https://orcid.org/0009-0006-8283-9441"
+- family-names: Beenakker
+  given-names: Jan-Willem M.
+  email: j.w.m.beenakker@lumc.nl
+  orcid: "https://orcid.org/0000-0003-0479-5587"
+message: If you use this software, please cite our article describing the
+  three-dimensional retinal model, as well as the original SyntEyes article.
+preferred-citation:
+  authors:
+  - family-names: Dam
+    given-names: Nadine P.
+    name-particle: van
+    orcid: "https://orcid.org/0009-0006-8283-9441"
+  - family-names: Vught
+    given-names: Luc
+    name-particle: van
+    orcid: "https://orcid.org/0000-0001-8290-9071"
+  - family-names: Rozema
+    given-names: Jos J.
+    orcid: "https://orcid.org/0000-0001-8124-8646"
+  - family-names: Habraken
+    given-names: Steven J. M.
+    orcid: "https://orcid.org/0000-0001-9986-886X"
+  - family-names: Beenakker
+    given-names: Jan-Willem M.
+    orcid: "https://orcid.org/0000-0003-0479-5587"
+  status: preprint
+  title: "Three-dimensional stochastic retinal models for synthetic eye-models"
+  type: article
+  year: 2026
+references:
+- authors:
+  - family-names: Rozema
+    given-names: Jos J.
+    orcid: "https://orcid.org/0000-0001-8124-8646"
+  - family-names: Rodriguez
+    given-names: Pablo
+  - family-names: Navarro
+    given-names: Rafael
+  - family-names: Tassignon
+    given-names: Marie-José
+  date-published: 2016-02-19
+  doi: 10.1167/iovs.15-18067
+  issn: 1552-5783
+  issue: 2
+  journal: Investigative Ophthalmology & Visual Science
+  start: 683
+  end: 691
+  title: "SyntEyes: A Higher-Order Statistical Eye Model for Healthy Eyes"
+  type: article
+  volume: 57
+title: "3D SyntEyes"
+repository-code: "https://github.com/MREYE-LUMC/3dsynteyes"
+url: "https://demo.mreye.nl/synteyes"
+license: CC0-1.0
