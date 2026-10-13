@@ -169,10 +169,12 @@ def create_retina_curvature(synteyes_orig: pd.DataFrame, mu_retina: NDArray, cov
     Returns
     -------
     pandas.DataFrame
-        Input dataframe with ``RetNT``, ``RetIS``, and ``RetPA`` added.
+        Copy of the input dataframe with ``RetNT``, ``RetIS``, and ``RetPA`` added.
     """
+    synteyes = synteyes_orig.copy()
+
     # The SyntEyes axial length includes the retinal thickness, the retina model's axial length does not
-    axial_lengths = np.array(synteyes_orig["AL"] - synteyes_orig["RT"])
+    axial_lengths = np.array(synteyes["AL"] - synteyes["RT"])
 
     n_rows = len(axial_lengths)
     cond_sgm = np.empty((n_rows, 3))
@@ -180,10 +182,10 @@ def create_retina_curvature(synteyes_orig: pd.DataFrame, mu_retina: NDArray, cov
         conditional_mean_sgm, conditional_cov_sgm = conditional_sgm(mu_retina, cov_retina, [0], al)
         cond_sgm[idx, :] = stats.multivariate_normal.rvs(mean=conditional_mean_sgm, cov=conditional_cov_sgm)
 
-    synteyes_orig["RetNT"] = cond_sgm[:, 0]
-    synteyes_orig["RetIS"] = cond_sgm[:, 1]
-    synteyes_orig["RetPA"] = cond_sgm[:, 2]
-    return synteyes_orig
+    synteyes["RetNT"] = cond_sgm[:, 0]
+    synteyes["RetIS"] = cond_sgm[:, 1]
+    synteyes["RetPA"] = cond_sgm[:, 2]
+    return synteyes
 
 
 def create_mgmm_data(
