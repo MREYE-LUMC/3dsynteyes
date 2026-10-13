@@ -4,7 +4,7 @@ from typing import TYPE_CHECKING
 
 import numpy as np
 import pandas as pd
-import scipy.stats as stats
+from scipy import stats
 
 if TYPE_CHECKING:
     from collections.abc import Sequence
